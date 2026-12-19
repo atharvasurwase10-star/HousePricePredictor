@@ -89,6 +89,4 @@ California Housing Dataset from Scikit-learn.
 ## 👨‍💻 Author
 Atharva surwase
 
-Atharva Surwase
-
 [GitHub Profile](https://github.com/atharvasurwase10-star)
