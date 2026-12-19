@@ -1,69 +1,94 @@
-# 🏠 California House Price Prediction
+# California House Price Prediction 🏡
 
-## Project Overview
-An end-to-end Machine Learning project that predicts California house values using a Random Forest Regressor.
+An end-to-end Machine Learning project that predicts California house prices using multiple regression algorithms and a deployed Streamlit web application.
 
-The project includes data preprocessing, exploratory data analysis, model training, evaluation, hyperparameter tuning and a Streamlit web application.
+## 🚀 Live Demo
 
-## Technologies Used
+[Open House Price Predictor](https://housepricepredictor-fgddvwdplbcv5qsiypqjbv.streamlit.app/)
+
+## 📌 Project Overview
+
+This project uses the California Housing dataset to predict median house values based on various housing and demographic features.
+
+The project covers the complete Machine Learning workflow, from data exploration and preprocessing to model training, evaluation, hyperparameter tuning, and deployment.
+
+## 🛠️ Technologies Used
+
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+- Pandas and NumPy
+- Matplotlib and Seaborn
 - Scikit-learn
-- Streamlit
 - Joblib
+- Streamlit
+- Jupyter Notebook
 
-## Machine Learning Algorithms
+## 🤖 Machine Learning Algorithms
+
+The following regression algorithms were implemented and compared:
+
 1. Linear Regression
 2. Ridge Regression
 3. Lasso Regression
 4. Decision Tree Regressor
 5. Random Forest Regressor
-6. KNN Regressor
-7. Support Vector Regressor
+6. K-Nearest Neighbors
+7. Support Vector Regression
 8. Gradient Boosting Regressor
 9. AdaBoost Regressor
 10. Extra Trees Regressor
 
-## Best Model
-**Random Forest Regressor**
+**Final Model:** Random Forest Regressor
 
 Hyperparameter tuning was performed using GridSearchCV.
 
-## Features
-- House price prediction
-- Eight housing-related input features
-- Interactive Streamlit interface
-- Prediction history
-- CSV download functionality
-- Input validation
+## 📊 Evaluation Metrics
 
-## Dataset
-California Housing Dataset from Scikit-learn.
+Models were evaluated using:
 
-## How to Run
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
+- R² Score
 
-1. Clone or download this repository.
-2. Install the required dependencies:
-
-   `pip install -r requirements.txt`
-
-3. Run the Streamlit application:
-
-   `streamlit run app.py`
-
-## Project Structure
+## 📂 Project Structure
 
 ```text
-House_Price_Prediction/
+HousePricePredictor/
 │
+├── House_Price_Prediction.ipynb
 ├── app.py
 ├── house_price_model.pkl
 ├── requirements.txt
 └── README.md
 ```
 
-## Author
+## 💻 Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/atharvasurwase10-star/HousePricePredictor.git
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the Streamlit application:
+
+```bash
+streamlit run app.py
+```
+
+## 📈 Dataset
+
+California Housing Dataset from Scikit-learn.
+
+## 👨‍💻 Author
+Atharva surwase
+
 Atharva Surwase
+
+[GitHub Profile](https://github.com/atharvasurwase10-star)
